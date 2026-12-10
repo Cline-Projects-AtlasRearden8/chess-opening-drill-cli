@@ -120,7 +120,7 @@ def track_mistake(mistake_data: dict, log_path: Path) -> None:
     """Append a mistake record to the mistake log file."""
     log_path.parent.mkdir(parents=True, exist_ok=True)
     record = {
-        "timestamp": datetime.now().replace(tzinfo=None).isoformat() + "Z",
+        "timestamp": datetime.now().isoformat(),
         "mistake": mistake_data.get("expected_next"),
         "user_provided": mistake_data.get("user_provided"),
         "sequence": mistake_data.get("full_sequence"),
@@ -193,7 +193,7 @@ def run_drill(
             mistakes_logged += 1
             csv_records.append(
                 {
-                    "timestamp": datetime.now().replace(tzinfo=None).isoformat() + "Z",
+                    "timestamp": datetime.now().isoformat(),
                     "expected": exp,
                     "user": provided,
                     "sequence": result["full_sequence"],
