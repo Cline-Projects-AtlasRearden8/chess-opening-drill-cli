@@ -1,0 +1,13 @@
+Problem: Adult chess players returning to the game after a long hiatus rely on paper notation and memory to drill opening lines, but have no way to track which lines they've mastered vs. which ones cause repeated mistakes, leading to inefficient study sessions and stagnating improvement. For example, Dylan, a registered nurse returning to chess after 10 years, repeatedly drills the same familiar lines he already knows while avoiding the ones he struggles with, because his only feedback is a mental note he forgets by the next session.
+
+Who: Dylan Asdale, a registered nurse turned AI author and founder of Asdale Dynamics, LLC (formed Oct 2026, Indiana), who recently returned to chess after a decade away and wants a systematic way to drill opening positions learned from paper books during breaks between shifts, without needing a screen-rich app or internet connection.
+
+Today: Dylan copes by manually recording opening moves in a notebook, then replaying them from memory, but he cannot easily track which specific lines cause him errors, nor can he generate randomized prompts to test himself. He occasionally uses chess.com's computer-generated puzzles, but those require internet, account creation, and are designed for tactics rather than opening-position drilling — they also stop working when he's offline on the hospital unit.
+
+Alternatives:
+1. Chess.com Opening Trainer — requires an online account, uses a game-focused UI designed for playing rather than paper-style drilling, and offline access is limited to premium subscribers. It also tracks data in proprietary formats that cannot be exported cleanly.
+2. Fritz 17 Opening Book — expensive desktop software ($100+), steep learning curve, not CLI-friendly, requires Windows/macOS installation, and does not offer randomized prompt generation or mistake-tracking features for casual drillers.
+
+Why this wins: Generates truly randomized opening-line prompts purely from PGN data without any internet dependency, scores user responses with immediate correctness feedback, tracks mistake frequency per opening over time with timestamps, exports clean JSON/CSV for progress review that can be imported into spreadsheets or other tools, zero runtime dependencies beyond the Python standard library, runs in a terminal during lunch breaks or between shifts, and respects user privacy by never requiring an account, API key, or game assets.
+
+VERDICT: BUILD
